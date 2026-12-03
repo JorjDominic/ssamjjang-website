@@ -1,0 +1,330 @@
+[     172ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=c2ba0c8c:15741
+[    1400ms] [ERROR] %o
+
+%s
+
+%s
+ Error: Invalid hook call. Hooks can only be called inside of the body of a function component. This could happen for one of the following reasons:
+1. You might have mismatching versions of React and the renderer (such as React DOM)
+2. You might be breaking the Rules of Hooks
+3. You might have more than one copy of React in the same app
+See https://react.dev/link/invalid-hook-call for tips about how to debug and fix this problem.
+    at Object.throwInvalidHookError (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=c2ba0c8c:4323:10)
+    at exports.useEffect (http://127.0.0.1:5173/node_modules/.vite/deps/react-CMum_NdB.js?v=c2ba0c8c:737:31)
+    at http://127.0.0.1:5173/src/three/SceneCanvas.jsx?t=1796267863744:23:3
+    at Object.react_stack_bottom_frame (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=c2ba0c8c:14115:13)
+    at runWithFiberInDEV (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=c2ba0c8c:888:66)
+    at commitHookEffectListMount (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=c2ba0c8c:6841:153)
+    at commitHookPassiveMountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=c2ba0c8c:6876:55)
+    at reconnectPassiveEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=c2ba0c8c:8341:6)
+    at recursivelyTraverseReconnectPassiveEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=c2ba0c8c:8328:5)
+    at commitPassiveMountOnFiber (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=c2ba0c8c:8301:959) The above error occurred in the <SceneCanvas> component. React will try to recreate this component tree from scratch using the error boundary you provided, SceneFallback. @ http://127.0.0.1:5173/@vite/client:364
+[    1401ms] [ERROR] %o
+
+%s
+
+%s
+ Error: Invalid hook call. Hooks can only be called inside of the body of a function component. This could happen for one of the following reasons:
+1. You might have mismatching versions of React and the renderer (such as React DOM)
+2. You might be breaking the Rules of Hooks
+3. You might have more than one copy of React in the same app
+See https://react.dev/link/invalid-hook-call for tips about how to debug and fix this problem.
+    at Object.throwInvalidHookError (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=c2ba0c8c:4323:10)
+    at exports.useEffect (http://127.0.0.1:5173/node_modules/.vite/deps/react-CMum_NdB.js?v=c2ba0c8c:737:31)
+    at http://127.0.0.1:5173/src/three/SceneCanvas.jsx?t=1796267863744:23:3
+    at Object.react_stack_bottom_frame (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=c2ba0c8c:14115:13)
+    at runWithFiberInDEV (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=c2ba0c8c:888:66)
+    at commitHookEffectListMount (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=c2ba0c8c:6841:153)
+    at commitHookPassiveMountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=c2ba0c8c:6876:55)
+    at reconnectPassiveEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=c2ba0c8c:8341:6)
+    at recursivelyTraverseReconnectPassiveEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=c2ba0c8c:8328:5)
+    at reconnectPassiveEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=c2ba0c8c:8346:432) The above error occurred in the <SceneCanvas> component. React will try to recreate this component tree from scratch using the error boundary you provided, SceneFallback. @ http://127.0.0.1:5173/@vite/client:364
+[   17729ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=c2ba0c8c:15741
+[   18251ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=c2ba0c8c:15741
+[   18745ms] [WARNING] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://127.0.0.1:5173/@vite/client:364
+[  201292ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=c2ba0c8c:15741
+[  201836ms] [WARNING] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://127.0.0.1:5173/@vite/client:364
+[  262772ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=c2ba0c8c:15741
+[  263212ms] [WARNING] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://127.0.0.1:5173/@vite/client:364
+[  263747ms] [ERROR] THREE.WebGLProgram: Shader Error 0 - VALIDATE_STATUS false
+
+Material Name: 
+Material Type: MeshStandardMaterial
+
+Program Info Log: Vertex shader is not compiled.
+VERTEX
+
+ERROR: 0:393: 'MAP_UV' : undeclared identifier
+ERROR: 0:393: 'constructor' : not enough data provided for construction
+
+  388: void main() {
+  389: #if defined( USE_UV ) || defined( USE_ANISOTROPY )
+  390: 	vUv = vec3( uv, 1 ).xy;
+  391: #endif
+  392: #ifdef USE_MAP
+> 393: 	vMapUv = ( mapTransform * vec3( MAP_UV, 1 ) ).xy;
+  394: #endif
+  395: #ifdef USE_ALPHAMAP
+  396: 	vAlphaMapUv = ( alphaMapTransform * vec3( ALPHAMAP_UV, 1 ) ).xy;
+  397: #endif
+  398: #ifdef USE_LIGHTMAP
+  399: 	vLightMapUv = ( lightMapTransform * vec3( LIGHTMAP_UV, 1 ) ).xy;
+ @ http://127.0.0.1:5173/@vite/client:364
+[  263747ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  263774ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  263800ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  263806ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  263823ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  263832ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  263835ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  263909ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  263916ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  263923ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  263929ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  263936ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  263944ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  263951ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  263957ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  263964ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  263971ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  263978ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  263984ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  263992ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  263999ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264005ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264013ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264019ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264026ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264033ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264040ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264047ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264055ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264061ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264069ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264075ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264082ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264089ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264096ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264103ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264110ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264118ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264124ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264132ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264138ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264145ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264152ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264158ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264166ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264172ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264179ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264186ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264194ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264203ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264209ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264216ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264223ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264228ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264235ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264243ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264249ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264256ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264263ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264269ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264276ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264283ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264290ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264297ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264304ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264312ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264318ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264325ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264332ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264339ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264346ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264353ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264360ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264367ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264374ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264381ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264388ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264395ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264401ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264408ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264415ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264422ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264430ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264436ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264443ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264450ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264457ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264464ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264472ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264478ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264485ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264492ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264499ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264506ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264513ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264519ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264526ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264533ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264540ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264547ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264554ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264561ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264568ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264575ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264582ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264589ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264596ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264603ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264610ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264617ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264624ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264632ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264638ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264646ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264653ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264659ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264666ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264672ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264679ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264687ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264694ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264700ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264708ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264715ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264722ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264728ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264735ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264742ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264749ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264756ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264762ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264771ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264777ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264783ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264790ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264798ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264804ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264811ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264818ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264825ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264832ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264839ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264846ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264853ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264860ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264867ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264873ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264880ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264887ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264895ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264901ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264908ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264915ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264923ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264929ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264936ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264943ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264950ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264957ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264964ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264971ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264978ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264985ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264992ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  264998ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265005ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265012ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265019ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265026ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265033ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265040ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265048ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265054ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265061ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265068ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265075ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265082ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265089ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265096ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265103ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265110ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265116ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265124ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265131ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265137ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265144ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265151ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265158ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265165ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265172ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265179ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265186ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265193ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265200ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265207ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265214ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265221ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265228ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265235ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265242ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265249ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265256ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265263ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265270ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265287ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265288ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265291ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265297ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265305ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265312ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265319ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265326ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265332ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265339ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265346ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265353ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265360ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265367ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265374ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265381ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265387ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265395ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265401ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265408ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265415ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265422ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265429ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265436ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265443ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265450ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265458ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265464ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265471ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265477ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265485ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265492ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265499ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265505ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265512ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265520ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265526ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265534ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265540ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265547ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265554ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265561ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265568ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265575ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265582ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265589ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265596ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265603ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265610ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265617ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265624ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265630ms] [WARNING] WebGL: INVALID_OPERATION: useProgram: program not valid @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  265631ms] [WARNING] WebGL: too many errors, no more errors will be reported to the console for this context. @ http://127.0.0.1:5173/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c2ba0c8c:48359
+[  271666ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=c2ba0c8c:15741

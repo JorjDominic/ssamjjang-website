@@ -1,0 +1,134 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - link "Skip to content" [ref=e4] [cursor=pointer]:
+      - /url: "#main-content"
+    - navigation "Main navigation" [ref=e5]:
+      - link "Ssamjang" [ref=e6] [cursor=pointer]:
+        - /url: "#top"
+        - generic [aria-hidden] [ref=e7]: 쌈
+        - text: Ssamjang
+      - generic [ref=e8]:
+        - link "Grill sets" [ref=e9] [cursor=pointer]:
+          - /url: "#promos"
+        - link "Menu" [ref=e10] [cursor=pointer]:
+          - /url: "#menu"
+        - link "Branches" [ref=e11] [cursor=pointer]:
+          - /url: "#branches"
+        - link "Book a Table" [ref=e12] [cursor=pointer]:
+          - /url: "#reservation"
+  - main [ref=e13]:
+    - region "SSAMJANG" [ref=e14]:
+      - generic:
+        - heading "SSAMJANG" [level=1]
+      - generic:
+        - generic:
+          - paragraph: Korean BBQ, hot off the grill.
+          - text: Gather around the grill and build your perfect bite.
+        - generic:
+          - list "Price per guest":
+            - listitem:
+              - strong: ₱499
+              - generic: Pork Unlimited
+            - listitem:
+              - strong: ₱699
+              - generic: Pork & Beef Unlimited
+            - listitem:
+              - strong: ₱899
+              - generic: Premium Unlimited
+          - paragraph: Daily, 11 AM–10 PM
+        - generic:
+          - link "Book a Table" [ref=e15] [cursor=pointer]:
+            - /url: "#reservation"
+          - link "Order" [ref=e16] [cursor=pointer]:
+            - /url: "#menu"
+        - status
+    - region "Unlimited grill sets" [ref=e17]:
+      - heading "Unlimited grill sets" [level=2] [ref=e18]
+      - generic [ref=e19]:
+        - article [ref=e20]:
+          - heading "Pork Unlimited" [level=3] [ref=e21]
+          - paragraph [ref=e22]: ₱499 per guest
+          - paragraph [ref=e23]: Pork belly, rice, and refillable banchan.
+        - article [ref=e24]:
+          - heading "Pork & Beef Unlimited" [level=3] [ref=e25]
+          - paragraph [ref=e26]: ₱699 per guest
+          - paragraph [ref=e27]: Everything in Pork Unlimited, plus sliced beef.
+        - article [ref=e28]:
+          - heading "Premium Unlimited" [level=3] [ref=e29]
+          - paragraph [ref=e30]: ₱899 per guest
+          - paragraph [ref=e31]: Pork, beef, and a rotating selection of premium cuts.
+    - region "Build your ssam" [ref=e32]:
+      - heading "Build your ssam" [level=2] [ref=e33]
+      - paragraph [ref=e34]: Choose a bowl to add its ingredient. Choose it again to remove it.
+      - group "Banchan bowls" [ref=e37]:
+        - button "Kimchi" [ref=e38] [cursor=pointer]
+        - button "Garlic" [ref=e41] [cursor=pointer]
+        - button "Ssamjang" [ref=e44] [cursor=pointer]
+        - button "Green onion salad" [ref=e47] [cursor=pointer]
+        - button "Pickled radish" [ref=e50] [cursor=pointer]
+      - generic [ref=e53]:
+        - paragraph [ref=e54]:
+          - strong [ref=e55]: "Your combo:"
+          - text: No ingredients yet
+        - button "Reset" [ref=e56] [cursor=pointer]
+    - region "From the grill" [ref=e57]:
+      - heading "From the grill" [level=2] [ref=e58]
+      - group "Menu categories" [ref=e59]:
+        - button "All" [pressed] [ref=e60] [cursor=pointer]
+        - button "Grill" [ref=e61] [cursor=pointer]
+        - button "Sides" [ref=e62] [cursor=pointer]
+      - generic [ref=e63]:
+        - article [ref=e64]:
+          - heading "Samgyeopsal" [level=3] [ref=e65]
+          - paragraph [ref=e66]: Thick-cut pork belly for the tabletop grill.
+        - article [ref=e67]:
+          - heading "Bulgogi" [level=3] [ref=e68]
+          - paragraph [ref=e69]: Thinly sliced beef in a sweet soy marinade.
+        - article [ref=e70]:
+          - heading "Kimchi" [level=3] [ref=e71]
+          - paragraph [ref=e72]: Fermented Napa cabbage with Korean chili.
+        - article [ref=e73]:
+          - heading "Ssam Set" [level=3] [ref=e74]
+          - paragraph [ref=e75]: Lettuce, garlic, and savory ssamjang for wrapping.
+    - region "Find a branch" [ref=e76]:
+      - heading "Find a branch" [level=2] [ref=e77]
+      - generic [ref=e78]:
+        - article [ref=e79]:
+          - heading "Quezon City" [level=3] [ref=e80]
+          - paragraph [ref=e81]: 42 Ember Lane, Quezon City
+        - article [ref=e82]:
+          - heading "Makati" [level=3] [ref=e83]
+          - paragraph [ref=e84]: 18 Grill Street, Makati
+        - article [ref=e85]:
+          - heading "Pasig" [level=3] [ref=e86]
+          - paragraph [ref=e87]: 76 Ssam Avenue, Pasig
+    - region "Book a table" [ref=e88]:
+      - heading "Book a table" [level=2] [ref=e89]
+      - generic [ref=e90]:
+        - generic [ref=e91]:
+          - text: Name
+          - textbox "Name" [ref=e92]
+        - generic [ref=e93]:
+          - text: Date
+          - textbox "Date" [ref=e94]
+        - generic [ref=e95]:
+          - text: Time
+          - textbox "Time" [ref=e96]
+        - generic [ref=e97]:
+          - text: Guests
+          - spinbutton "Guests" [ref=e98]: "2"
+        - button "Check reservation details" [ref=e99] [cursor=pointer]
+        - status
+  - contentinfo [ref=e100]:
+    - generic [ref=e101]:
+      - generic [ref=e102]:
+        - strong [ref=e103]: Ssamjang
+        - paragraph [ref=e104]: Daily, 11 AM–10 PM
+      - navigation "Footer navigation" [ref=e105]:
+        - link "Menu" [ref=e106] [cursor=pointer]:
+          - /url: "#menu"
+        - link "Branches" [ref=e107] [cursor=pointer]:
+          - /url: "#branches"
+        - link "Reservations" [ref=e108] [cursor=pointer]:
+          - /url: "#reservation"
+      - paragraph [ref=e109]: Restaurant concept. Food imagery, prices, and locations are illustrative.

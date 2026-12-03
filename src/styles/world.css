@@ -1,0 +1,86 @@
+﻿/* Final world presentation, with a plain-section fallback when WebGL is unavailable. */
+body { background: var(--world-background, var(--color-background)); }
+.site-header { background: linear-gradient(#151512f5,#151512d9); }
+.world-preloader { position: fixed; z-index: 100; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.5rem; background: #10100e; opacity: 1; transition: opacity 450ms, visibility 450ms; }
+.world-preloader[data-done='true'] { opacity: 0; visibility: hidden; pointer-events: none; }
+.world-preloader strong { font: 400 clamp(2rem,6vw,4rem)/1.1 var(--font-promo); letter-spacing: .03em; animation: word-ignite 900ms both; }
+.world-preloader > span { color: var(--color-muted); font-size: .56rem; letter-spacing: .15em; }
+.loading-coals { display: flex; align-items: center; gap: .4rem; height: 2rem; }
+.loading-coals i { width: 1.5rem; height: 1.2rem; border-radius: 35% 45% 25% 50%; background: #2b1e17; animation: coal-ignite 900ms ease-in-out alternate infinite; }
+.loading-coals i:nth-child(2n) { animation-delay: 180ms; transform: rotate(25deg); }
+.loading-coals i:nth-child(3n) { animation-delay: 350ms; }
+@keyframes coal-ignite { to { background: #c4461d; box-shadow: 0 0 22px #ee652c66, inset 0 0 5px #ffcc7f; } }
+@keyframes word-ignite { from { opacity: 0; } to { opacity: 1; } }
+.world-controls { position: fixed; z-index: 25; bottom: max(1.2rem,env(safe-area-inset-bottom)); left: var(--gutter); display: flex; gap: .5rem; pointer-events: auto; }
+.world-controls button { min-height: 44px; padding: .6rem .85rem; background: #151512e8; border: 1px solid #8b8067; color: var(--color-paper); font-size: .65rem; cursor: pointer; }
+.world-controls button[aria-pressed='true'] { border-color: var(--color-accent); }
+.world-page[data-world='true'] .hero-bottom { bottom: 4rem; min-height: 44px; }
+.world-page[data-world='true'] .station-panel { bottom: 6rem; scrollbar-width: thin; scrollbar-color: #81775e #171813; scroll-padding-block: 1.2rem; }
+.world-page[data-world='true'] .station-panel .section-heading { display: block; }
+.world-page[data-world='true'] .station-panel .section-heading p, .world-page[data-world='true'] .branch-row p, .world-page[data-world='true'] :is(.branch-number,.branch-note) { color: var(--color-muted); }
+.world-page[data-world='true'] .branch-list { margin-top: 1.5rem; border-color: var(--color-border); }
+.world-page[data-world='true'] .branch-row { display: grid; grid-template-columns: 1.5rem 1fr; gap: .5rem 1rem; padding: 1.2rem .5rem; border-color: var(--color-border); }
+.world-page[data-world='true'] .branch-row p, .world-page[data-world='true'] .branch-actions { grid-column: 2; }
+.world-page[data-world='true'] .branch-row h3 { font-size: 1.9rem; }
+.world-page[data-world='true'] .branch-row:hover, .world-page[data-world='true'] .branch-row[data-selected='true'] { background: #e1d6c210; }
+.branch-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; }
+.branch-select { min-height: 44px; padding: .6rem .85rem; border: 1px solid currentColor; background: transparent; color: inherit; font: 700 .7rem var(--font-body); cursor: pointer; }
+.branch-select[aria-pressed='true'] { background: var(--color-accent); color: #151512; border-color: var(--color-accent); }
+.world-page[data-world='true'] .reservation-heading { padding-top: 0; }
+.world-page[data-world='true'] .reservation-heading > p:not(.eyebrow) { margin-top: 1.2rem; }
+.world-page[data-world='true'] .reservation-hours { margin-top: 1rem; }
+.world-page[data-world='true'] .reservation-form { padding: 1.2rem; gap: 1rem; }
+.world-page[data-world='true'] .site-footer { color: var(--color-paper); padding-top: 1rem; }
+.world-page[data-world='true'] .footer-top, .world-page[data-world='true'] .footer-bottom { flex-direction: column; align-items: flex-start; gap: .7rem; border-color: var(--color-border); }
+.world-page[data-world='true'] .footer-top nav { gap: 1rem; }
+.world-page[data-world='true'] .footer-wordmark .brand-logo { width: 90px; }
+.world-page[data-world='true'] .footer-brand-name { font-size: 2rem; }
+.world-page[data-world='true'] .site-footer :focus-visible { outline-color: var(--color-accent); }
+body:has(.world-page[data-world='true']) .table-dock { left: auto; right: var(--gutter); bottom: 5.1rem; transform: none; width: min(430px,40vw); gap: .7rem; padding: .7rem; }
+body:has(.world-page[data-world='true']) .table-dock .button { min-height: 44px; font-size: .65rem; padding: .6rem .8rem; gap: .5rem; }
+@media (max-width: 950px) {
+  .nav-links { gap: 1.2rem; }
+}
+@media (max-width: 640px) {
+  .world-page[data-world='true'] .station-panel { bottom: 7.9rem; max-height: 42dvh; }
+  .world-controls { left: .75rem; bottom: calc(4.1rem + env(safe-area-inset-bottom)); }
+  .world-controls button { padding: .5rem .7rem; }
+  .station-nav { bottom: max(.5rem,env(safe-area-inset-bottom)); }
+  .world-page[data-world='true'] .grill-lab { bottom: 8rem; }
+  .world-page[data-world='true'] .hero-bottom { display: none; }
+  .world-page[data-world='true'] .station-panel h2 { font-size: 2.65rem; }
+  .world-page[data-world='true'] .station-panel .eyebrow { margin-bottom: 1rem; }
+  .world-page[data-world='true'] .reservation-form { padding: .8rem; }
+  .world-page[data-world='true'] .footer-wordmark { gap: .2rem; }
+  .world-page[data-world='true'] .footer-brand-name { font-size: 1.6rem; }
+  .world-page[data-world='true'] .branch-row h3 { font-size: 1.7rem; }
+  .world-page[data-world='false'] .world-controls { position: absolute; bottom: .5rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .world-preloader, .world-preloader * { animation: none !important; transition-duration: 100ms !important; }
+  .loading-coals i { background: #b9401a; }
+}
+@media (max-height: 600px) and (min-width: 641px) {
+  .world-page[data-world='true'] .hero-content { top: 7rem; padding: .6rem; }
+  .world-page[data-world='true'] #hero-title { font-size: 2.7rem; }
+  .world-page[data-world='true'] .hero-copy > p { display: none; }
+  .world-page[data-world='true'] .grill-lab { left: auto; right: var(--gutter); bottom: 6rem; }
+}
+@media (max-width: 640px) {
+  .world-page[data-world='true'] .reservation-heading h2 { font-size: 2rem; }
+  .world-page[data-world='true'] .reservation-heading .eyebrow { margin-bottom: .6rem; }
+  .world-page[data-world='true'] .reservation-heading > p:not(.eyebrow) { font-size: .76rem; line-height: 1.5; margin-top: .7rem; }
+  .world-page[data-world='true'] .reservation-layout { gap: 1rem; }
+  .world-page[data-world='true'] .reservation-hours { margin-top: .6rem; }
+  .world-page[data-world='true'] .form-heading h3 { font-size: 1.4rem; }
+}
+.world-page[data-world='true'] .hero[data-station-active='false'] .hero-visual { cursor: default; }
+.world-page[data-world='false'] .paper-section { background: var(--color-background); color: var(--color-paper); color-scheme: dark; }
+.world-page[data-world='false'] :is(.section-heading > p,.menu-card > p,.branch-row p,.branch-number,.branch-note) { color: var(--color-muted); }
+.world-page .paper-section .eyebrow { color: var(--color-muted); }
+.world-page[data-world='false'] .branch-row:hover, .world-page[data-world='false'] .branch-row[data-selected='true'] { background: #e1d6c210; }
+.world-page[data-world='false'] .menu-filters button:hover:not([aria-pressed='true']) { background: #e1d6c210; }
+.world-page[data-world='false'] .menu-filters button[aria-pressed='true'] { background: var(--color-accent); color: var(--color-background); border-color: var(--color-accent); }
+.world-page[data-world='false'] .paper-section :focus-visible { outline-color: var(--color-accent); }
+.doneness-control input[type='range'] { min-height: 44px; }
+.table-dock .clear-plan { min-width: 44px; min-height: 44px; }

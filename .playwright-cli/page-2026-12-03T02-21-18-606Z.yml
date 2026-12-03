@@ -1,0 +1,178 @@
+- generic [ref=f4e2]:
+  - banner [ref=f4e3]:
+    - link "Skip to content" [ref=f4e4] [cursor=pointer]:
+      - /url: "#main-content"
+    - navigation "Main navigation" [ref=f4e5]:
+      - link "Ssamjang" [ref=f4e6] [cursor=pointer]:
+        - /url: "#top"
+        - generic [aria-hidden] [ref=f4e7]: 쌈
+        - text: Ssamjang
+      - generic [ref=f4e8]:
+        - link "Grill sets" [ref=f4e9] [cursor=pointer]:
+          - /url: "#promos"
+        - link "Menu" [ref=f4e10] [cursor=pointer]:
+          - /url: "#menu"
+        - link "Branches" [ref=f4e11] [cursor=pointer]:
+          - /url: "#branches"
+        - link "Book a Table" [ref=f4e12] [cursor=pointer]:
+          - /url: "#reservation"
+          - text: Book a Table
+          - generic [aria-hidden] [ref=f4e13]: ↗
+  - main [ref=f4e14]:
+    - region "SSAMJANG" [ref=f4e15]:
+      - generic:
+        - heading "SSAMJANG" [level=1]
+      - generic:
+        - generic:
+          - generic: Korean BBQ / Made for sharing
+          - paragraph: Korean BBQ, hot off the grill.
+          - generic: Gather around the grill and build your perfect bite.
+        - generic:
+          - list "Price per guest":
+            - listitem:
+              - strong: ₱499
+              - generic: Pork Unlimited
+            - listitem:
+              - strong: ₱699
+              - generic: Pork & Beef Unlimited
+            - listitem:
+              - strong: ₱899
+              - generic: Premium Unlimited
+          - paragraph: Daily, 11 AM–10 PM
+        - generic:
+          - link "Book a Table" [ref=f4e16] [cursor=pointer]:
+            - /url: "#reservation"
+          - link "Explore the menu" [ref=f4e17] [cursor=pointer]:
+            - /url: "#menu"
+            - text: Explore the menu
+            - generic [aria-hidden] [ref=f4e18]: ↗
+        - link "Scroll to fire it up" [ref=f4e19] [cursor=pointer]:
+          - /url: "#promos"
+          - generic [aria-hidden] [ref=f4e20]: ↓
+          - text: Scroll to fire it up
+        - status
+    - region "A full table. No holding back." [ref=f4e21]:
+      - generic [ref=f4e22]:
+        - paragraph [ref=f4e23]: 01 / Gather around
+        - heading [level=2] [ref=f4e24]:
+          - text: A full table.
+          - emphasis [ref=f4e25]: No holding back.
+        - paragraph [ref=f4e26]: Unlimited grill sets. Pick your cuts, pass the banchan, and stay for another round.
+      - generic [ref=f4e27]:
+        - img "Pork belly ready for the grill" [ref=f4e28]
+        - generic [aria-hidden] [ref=f4e29]: 맛있게 드세요
+      - generic [ref=f4e30]:
+        - article [ref=f4e31]:
+          - generic [aria-hidden] [ref=f4e32]: "01"
+          - heading "Pork Unlimited" [level=3] [ref=f4e33]
+          - paragraph [ref=f4e34]: ₱499 per guest
+          - paragraph [ref=f4e35]: Pork belly, rice, and refillable banchan.
+          - link "Choose this set" [ref=f4e36] [cursor=pointer]:
+            - /url: "#reservation"
+            - text: Choose this set
+            - generic [aria-hidden] [ref=f4e37]: ↗
+        - article [ref=f4e38]:
+          - generic [aria-hidden] [ref=f4e39]: "02"
+          - heading "Pork & Beef Unlimited" [level=3] [ref=f4e40]
+          - paragraph [ref=f4e41]: ₱699 per guest
+          - paragraph [ref=f4e42]: Everything in Pork Unlimited, plus sliced beef.
+          - link "Choose this set" [ref=f4e43] [cursor=pointer]:
+            - /url: "#reservation"
+            - text: Choose this set
+            - generic [aria-hidden] [ref=f4e44]: ↗
+        - article [ref=f4e45]:
+          - generic [aria-hidden] [ref=f4e46]: "03"
+          - heading "Premium Unlimited" [level=3] [ref=f4e47]
+          - paragraph [ref=f4e48]: ₱899 per guest
+          - paragraph [ref=f4e49]: Pork, beef, and a rotating selection of premium cuts.
+          - link "Choose this set" [ref=f4e50] [cursor=pointer]:
+            - /url: "#reservation"
+            - text: Choose this set
+            - generic [aria-hidden] [ref=f4e51]: ↗
+    - region "02 / One perfect bite Build your own ssam." [ref=f4e52]:
+      - heading "02 / One perfect bite Build your own ssam." [level=2] [ref=f4e53]:
+        - generic [ref=f4e54]: 02 / One perfect bite
+        - text: Build your
+        - emphasis [ref=f4e55]: own ssam.
+      - paragraph [ref=f4e56]: Choose a bowl to add its ingredient. Choose it again to remove it.
+      - group "Banchan bowls" [ref=f4e59]:
+        - button "Kimchi" [ref=f4e60] [cursor=pointer]
+        - button "Garlic" [ref=f4e63] [cursor=pointer]
+        - button "Ssamjang" [ref=f4e66] [cursor=pointer]
+        - button "Green onion salad" [ref=f4e69] [cursor=pointer]
+        - button "Pickled radish" [ref=f4e72] [cursor=pointer]
+      - generic [ref=f4e75]:
+        - paragraph [ref=f4e76]:
+          - strong [ref=f4e77]: "Your combo:"
+          - text: No ingredients yet
+        - button "Reset" [ref=f4e78] [cursor=pointer]
+    - region "Meet your next craving." [ref=f4e79]:
+      - paragraph [ref=f4e80]: 03 / The good stuff
+      - heading [level=2] [ref=f4e81]:
+        - text: Meet your
+        - emphasis [ref=f4e82]: next craving.
+      - group "Menu categories" [ref=f4e83]:
+        - button "All" [pressed] [ref=f4e84] [cursor=pointer]
+        - button "Grill" [ref=f4e85] [cursor=pointer]
+        - button "Sides" [ref=f4e86] [cursor=pointer]
+      - generic [ref=f4e87]:
+        - article [ref=f4e88]:
+          - heading "Samgyeopsal" [level=3] [ref=f4e90]
+          - paragraph [ref=f4e91]: Thick-cut pork belly for the tabletop grill.
+        - article [ref=f4e92]:
+          - heading "Bulgogi" [level=3] [ref=f4e94]
+          - paragraph [ref=f4e95]: Thinly sliced beef in a sweet soy marinade.
+        - article [ref=f4e96]:
+          - heading "Kimchi" [level=3] [ref=f4e98]
+          - paragraph [ref=f4e99]: Fermented Napa cabbage with Korean chili.
+        - article [ref=f4e100]:
+          - heading "Ssam Set" [level=3] [ref=f4e102]
+          - paragraph [ref=f4e103]: Lettuce, garlic, and savory ssamjang for wrapping.
+    - region "Closer to your crew." [ref=f4e104]:
+      - paragraph [ref=f4e105]: 04 / Your next gathering
+      - heading [level=2] [ref=f4e106]:
+        - text: Closer to
+        - emphasis [ref=f4e107]: your crew.
+      - generic [ref=f4e108]:
+        - article [ref=f4e109]:
+          - heading "Quezon City" [level=3] [ref=f4e110]
+          - paragraph [ref=f4e111]: 42 Ember Lane, Quezon City
+        - article [ref=f4e112]:
+          - heading "Makati" [level=3] [ref=f4e113]
+          - paragraph [ref=f4e114]: 18 Grill Street, Makati
+        - article [ref=f4e115]:
+          - heading "Pasig" [level=3] [ref=f4e116]
+          - paragraph [ref=f4e117]: 76 Ssam Avenue, Pasig
+    - region "Book a table" [ref=f4e118]:
+      - generic [ref=f4e119]:
+        - paragraph [ref=f4e120]: Save your seat
+        - heading "Book a table" [level=2] [ref=f4e121]
+        - paragraph [ref=f4e122]: Good food starts with good company.
+        - paragraph [ref=f4e123]: Explore your plans below. This concept form checks details only; it does not send a reservation.
+      - generic [ref=f4e124]:
+        - generic [ref=f4e125]:
+          - text: Name
+          - textbox "Name" [ref=f4e126]
+        - generic [ref=f4e127]:
+          - text: Date
+          - textbox "Date" [ref=f4e128]
+        - generic [ref=f4e129]:
+          - text: Time
+          - textbox "Time" [ref=f4e130]
+        - generic [ref=f4e131]:
+          - text: Guests
+          - spinbutton "Guests" [ref=f4e132]: "2"
+        - button "Check reservation details" [ref=f4e133] [cursor=pointer]
+  - contentinfo [ref=f4e134]:
+    - generic [ref=f4e135]:
+      - generic [ref=f4e136]:
+        - strong [ref=f4e137]: Ssamjang
+        - paragraph [ref=f4e138]: Daily, 11 AM–10 PM
+      - navigation "Footer navigation" [ref=f4e139]:
+        - link "Menu" [ref=f4e140] [cursor=pointer]:
+          - /url: "#menu"
+        - link "Branches" [ref=f4e141] [cursor=pointer]:
+          - /url: "#branches"
+        - link "Reservations" [ref=f4e142] [cursor=pointer]:
+          - /url: "#reservation"
+      - paragraph [ref=f4e143]: Restaurant concept. Food imagery, prices, and locations are illustrative.

@@ -1,0 +1,109 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - link "Skip to content" [ref=e4] [cursor=pointer]:
+      - /url: "#main-content"
+    - navigation "Main navigation" [ref=e5]:
+      - link "SSAMJANG EXPRESS home" [ref=e6] [cursor=pointer]:
+        - /url: "#top"
+        - img "SSAMJANG EXPRESS" [ref=e7]
+        - generic [ref=e8]:
+          - text: SSAMJANG
+          - generic [ref=e9]: EXPRESS
+      - generic [ref=e10]:
+        - link "Build your ssam" [ref=e11] [cursor=pointer]:
+          - /url: "#ssam-builder"
+        - link "The menu" [ref=e12] [cursor=pointer]:
+          - /url: "#menu"
+        - link "Grill sets" [ref=e13] [cursor=pointer]:
+          - /url: "#promos"
+        - link "Find us" [ref=e14] [cursor=pointer]:
+          - /url: "#branches"
+        - link "Get a table" [ref=e15] [cursor=pointer]:
+          - /url: "#reservation"
+          - text: Get a table
+          - generic [aria-hidden] [ref=e16]: ↗
+  - generic [ref=e17]:
+    - main:
+      - region "GOOD FOOD. GREAT SSAM.":
+        - group "Grill controls" [ref=e256]:
+          - button "Pause motion" [ref=e257] [cursor=pointer]
+          - button "Sound on" [pressed] [ref=e271] [cursor=pointer]
+        - status
+      - generic "Book a table" [ref=e209]:
+        - region "YOUR PEOPLE. OUR TABLE." [ref=e210]:
+          - generic [ref=e211]:
+            - generic [ref=e212]:
+              - paragraph [ref=e213]: 05 / Make it a plan
+              - heading "YOUR PEOPLE. OUR TABLE." [level=2] [ref=e214]: YOUR PEOPLE.OUR TABLE.
+              - paragraph [ref=e215]: Birthday? Catch-up? Just really hungry?There’s a seat for you here.
+              - generic [ref=e216]: Daily, 11 AM–10 PM
+            - generic [ref=e218]:
+              - generic [ref=e219]:
+                - heading "Plan your next gathering" [level=3] [ref=e220]
+                - generic [aria-hidden] [ref=e221]: ↗
+              - generic [ref=e222]:
+                - text: Your name
+                - textbox "Your name" [ref=e223]:
+                  - /placeholder: What should we call you?
+              - generic [ref=e224]:
+                - text: Your neighbourhood
+                - combobox "Your neighbourhood" [ref=e225]:
+                  - option "Choose a branch" [disabled]
+                  - option "Quezon City"
+                  - option "Makati" [selected]
+                  - option "Pasig"
+              - generic [ref=e226]:
+                - text: Date
+                - textbox "Date" [ref=e227]
+              - generic [ref=e228]:
+                - text: Time
+                - textbox "Time" [ref=e229]
+              - generic [ref=e230]:
+                - text: How many at the table?
+                - spinbutton "How many at the table?" [ref=e231]: "2"
+              - button "Check my table details" [ref=e232] [cursor=pointer]:
+                - text: Check my table details
+                - generic [aria-hidden] [ref=e233]: ↗
+              - paragraph [ref=e234]: "A little heads-up: this is a restaurant concept. This form checks your details but doesn’t send a booking."
+        - generic [ref=e236]:
+          - generic [ref=e237]:
+            - link "Back to the good stuff" [ref=e238] [cursor=pointer]:
+              - /url: "#top"
+              - text: Back to the good stuff
+              - generic [aria-hidden] [ref=e239]: ↑
+            - navigation "Footer navigation" [ref=e240]:
+              - link "Menu" [ref=e241] [cursor=pointer]:
+                - /url: "#menu"
+              - link "Find us" [ref=e242] [cursor=pointer]:
+                - /url: "#branches"
+              - link "Get a table ↗" [ref=e243] [cursor=pointer]:
+                - /url: "#reservation"
+          - generic [ref=e244]:
+            - img "SSAMJANG EXPRESS" [ref=e245]
+            - generic [ref=e246]:
+              - text: SSAMJANG
+              - generic [ref=e247]: EXPRESS
+          - generic [ref=e248]:
+            - paragraph [ref=e249]: Korean BBQ. Made for sharing.
+            - paragraph [ref=e250]: Restaurant concept. Imagery, prices & locations are illustrative.
+            - generic [aria-hidden] [ref=e251]: 잘 먹겠습니다
+    - navigation "Table stations" [ref=e259]:
+      - link "01 / Grill" [ref=e260] [cursor=pointer]:
+        - /url: "#top"
+      - link "02 / Build your ssam" [ref=e261] [cursor=pointer]:
+        - /url: "#ssam-builder"
+      - link "03 / Menu & sets" [ref=e262] [cursor=pointer]:
+        - /url: "#menu"
+      - link "04 / Branches" [ref=e263] [cursor=pointer]:
+        - /url: "#branches"
+      - link "05 / Book a table" [active] [ref=e264] [cursor=pointer]:
+        - /url: "#reservation"
+  - complementary "Your table plan" [ref=e265]:
+    - generic [ref=e266]:
+      - text: YOUR TABLE PLAN
+      - status [ref=e267]: Makati
+    - link "Plan my visit" [ref=e268] [cursor=pointer]:
+      - /url: "#reservation"
+      - text: Plan my visit
+      - generic [aria-hidden] [ref=e269]: ↗
+    - button "Clear table plan" [ref=e270] [cursor=pointer]: ×

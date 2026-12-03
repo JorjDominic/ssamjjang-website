@@ -1,0 +1,31 @@
+﻿async page => {
+  const verify = (condition, message) => { if (!condition) throw new Error(message); };
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  const original = await page.locator('canvas').elementHandle();
+  await page.locator('.station-nav a').nth(2).click();
+  await page.getByRole('button', {name:'Next dish', exact:true}).click();
+  await page.waitForFunction(() => document.querySelector('.world-dish-detail h3').textContent === 'Bulgogi');
+  await page.getByRole('button', {name:'Previous dish', exact:true}).focus();
+  await page.keyboard.press('Enter');
+  await page.waitForFunction(() => document.querySelector('.world-dish-detail h3').textContent === 'Samgyeopsal');
+  await page.locator('.world-dish-detail .button').click();
+  await page.waitForFunction(() => document.querySelector('.world-dish-detail .button').getAttribute('aria-pressed') === 'true');
+  await page.locator('.station-nav a').nth(1).click();
+  await page.getByRole('button', {name:'Kimchi',exact:true}).click();
+  await page.getByRole('button', {name:'Wrap my ssam'}).click();
+  await page.waitForFunction(() => document.querySelector('.wrap-action').getAttribute('aria-pressed') === 'true');
+  await page.locator('.station-nav a').nth(0).click();
+  await page.getByRole('button', {name:'Flip a slice'}).click();
+  await page.waitForFunction(() => document.querySelector('.grill-readout').textContent.includes('1 flip'));
+  verify(await original.evaluate(el => el === document.querySelector('canvas')), 'Canvas was replaced');
+  const fallbackContext = await page.context().browser().newContext();
+  const fallback = await fallbackContext.newPage();
+  await fallback.addInitScript(() => Object.defineProperty(navigator, 'connection', {value:{saveData:true},configurable:true}));
+  await fallback.goto('http://127.0.0.1:5173');
+  await fallback.waitForTimeout(1200);
+  verify(await fallback.locator('canvas').count() === 0, 'Save-data loaded WebGL');
+  verify(await fallback.locator('#menu .menu-card').count() === 4, 'Fallback menu missing');
+  verify(await fallback.locator('#reservation input').count() > 0, 'Fallback form missing');
+  await fallbackContext.close();
+  return {navigation:'passed', keyboardCycle:'passed', tablePlan:'passed', wrap:'passed', flip:'passed', persistentCanvas:'passed', saveDataFallback:'passed'};
+}

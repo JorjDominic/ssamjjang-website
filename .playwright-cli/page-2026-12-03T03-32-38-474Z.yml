@@ -1,0 +1,102 @@
+- generic [ref=f5e2]:
+  - banner [ref=f5e3]:
+    - link "Skip to content" [ref=f5e4] [cursor=pointer]:
+      - /url: "#main-content"
+    - navigation "Main navigation" [ref=f5e5]:
+      - link "Ssamjang home" [ref=f5e6] [cursor=pointer]:
+        - /url: "#top"
+        - generic [aria-hidden] [ref=f5e7]: 쌈
+        - generic [ref=f5e8]:
+          - text: Ssamjang
+          - generic [ref=f5e9]: KOREAN BBQ
+      - button "Menu +" [ref=f5e10] [cursor=pointer]
+  - generic [ref=f5e11]:
+    - main:
+      - region "GOOD FOOD. GREAT SSAM.":
+        - status
+      - generic "Menu & sets" [ref=f5e52]:
+        - region "COME HUNGRY." [ref=f5e53]:
+          - paragraph [ref=f5e54]: 01 / Straight to the good stuff
+          - heading "COME HUNGRY." [level=2] [ref=f5e55]
+          - paragraph [ref=f5e56]: Take a closer look. Pick your favourites.Build a table worth gathering around.
+          - group "Choose a dish" [ref=f5e57]:
+            - button "01 Samgyeopsal Grill" [pressed] [ref=f5e58] [cursor=pointer]:
+              - generic [ref=f5e59]: "01"
+              - text: Samgyeopsal
+              - generic [ref=f5e60]: Grill
+            - button "02 Bulgogi Grill" [ref=f5e61] [cursor=pointer]:
+              - generic [ref=f5e62]: "02"
+              - text: Bulgogi
+              - generic [ref=f5e63]: Grill
+            - button "03 Kimchi Sides" [ref=f5e64] [cursor=pointer]:
+              - generic [ref=f5e65]: "03"
+              - text: Kimchi
+              - generic [ref=f5e66]: Sides
+            - button "04 Ssam Set Sides" [ref=f5e67] [cursor=pointer]:
+              - generic [ref=f5e68]: "04"
+              - text: Ssam Set
+              - generic [ref=f5e69]: Sides
+          - article [ref=f5e70]:
+            - paragraph [ref=f5e71]: Grill / Your next favourite
+            - heading "Samgyeopsal" [level=3] [ref=f5e72]
+            - paragraph [ref=f5e73]: Thick-cut pork belly for the tabletop grill.
+            - paragraph [ref=f5e74]: Add it to your table plan, then keep exploring.
+            - button "Add to my table" [ref=f5e75] [cursor=pointer]:
+              - text: Add to my table
+              - generic [aria-hidden] [ref=f5e76]: +
+          - generic [ref=f5e77]:
+            - button "Previous dish" [ref=f5e78] [cursor=pointer]: Previous
+            - generic [ref=f5e79]: 1 / 4
+            - button "Next dish" [ref=f5e80] [cursor=pointer]: Next
+          - link "Find your grill set" [ref=f5e81] [cursor=pointer]:
+            - /url: "#promos"
+        - region "ALL IN. ALL YOURS." [ref=f5e82]:
+          - generic [ref=f5e83]:
+            - generic [ref=f5e84]:
+              - paragraph [ref=f5e85]: 02 / More of what you love
+              - heading "ALL IN. ALL YOURS." [level=2] [ref=f5e86]: ALL IN.ALL YOURS.
+              - paragraph [ref=f5e87]: Pick your grill set. Keep the banchan coming. There’s always room for one more round.
+              - generic [aria-hidden] [ref=f5e88]: 무한리필
+            - generic [ref=f5e89]:
+              - generic [ref=f5e90]:
+                - generic [ref=f5e91]: THE UNLIMITED LINEUP
+                - generic [ref=f5e92]: PER GUEST
+              - article [ref=f5e93]:
+                - generic [ref=f5e94]:
+                  - heading "Pork Unlimited" [level=3] [ref=f5e95]
+                  - paragraph [ref=f5e96]: Pork belly, rice, and refillable banchan.
+                - strong [ref=f5e97]: ₱499
+                - button "Choose Pork Unlimited" [ref=f5e98] [cursor=pointer]: +
+              - article [ref=f5e99]:
+                - generic [ref=f5e100]:
+                  - heading "Pork & Beef Unlimited" [level=3] [ref=f5e101]
+                  - paragraph [ref=f5e102]: Everything in Pork Unlimited, plus sliced beef.
+                - strong [ref=f5e103]: ₱699
+                - button "Choose Pork & Beef Unlimited" [ref=f5e104] [cursor=pointer]: +
+              - article [ref=f5e105]:
+                - generic [ref=f5e106]:
+                  - heading "Premium Unlimited" [level=3] [ref=f5e107]
+                  - paragraph [ref=f5e108]: Pork, beef, and a rotating selection of premium cuts.
+                - strong [ref=f5e109]: ₱899
+                - button "Choose Premium Unlimited" [ref=f5e110] [cursor=pointer]: +
+              - generic [ref=f5e111]:
+                - generic [ref=f5e112]: Rice + refillable banchan included
+                - link "Let’s eat" [ref=f5e113] [cursor=pointer]:
+                  - /url: "#reservation"
+                  - text: Let’s eat
+                  - generic [aria-hidden] [ref=f5e114]: ↗
+      - option "Choose a branch" [disabled] [selected]
+      - option "Quezon City"
+      - option "Makati"
+      - option "Pasig"
+    - navigation "Table stations" [ref=f5e46]:
+      - link "01 / Grill" [ref=f5e47] [cursor=pointer]:
+        - /url: "#top"
+      - link "02 / Build your ssam" [ref=f5e48] [cursor=pointer]:
+        - /url: "#ssam-builder"
+      - link "03 / Menu & sets" [active] [ref=f5e49] [cursor=pointer]:
+        - /url: "#menu"
+      - link "04 / Branches" [ref=f5e50] [cursor=pointer]:
+        - /url: "#branches"
+      - link "05 / Book a table" [ref=f5e51] [cursor=pointer]:
+        - /url: "#reservation"

@@ -1,0 +1,286 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - link "Skip to content" [ref=e4] [cursor=pointer]:
+      - /url: "#main-content"
+    - navigation "Main navigation" [ref=e5]:
+      - link "Ssamjang home" [ref=e6] [cursor=pointer]:
+        - /url: "#top"
+        - generic [aria-hidden] [ref=e7]: 쌈
+        - generic [ref=e8]:
+          - text: Ssamjang
+          - generic [ref=e9]: KOREAN BBQ
+      - generic [ref=e10]:
+        - link "Build your ssam" [ref=e11] [cursor=pointer]:
+          - /url: "#ssam-builder"
+        - link "The menu" [ref=e12] [cursor=pointer]:
+          - /url: "#menu"
+        - link "Grill sets" [ref=e13] [cursor=pointer]:
+          - /url: "#promos"
+        - link "Find us" [ref=e14] [cursor=pointer]:
+          - /url: "#branches"
+        - link "Get a table" [ref=e15] [cursor=pointer]:
+          - /url: "#reservation"
+          - text: Get a table
+          - generic [aria-hidden] [ref=e16]: ↗
+  - main [ref=e18]:
+    - region "GOOD FOOD. GREAT SSAM." [ref=e19]:
+      - generic:
+        - paragraph: Korean BBQ. All together.
+        - heading "GOOD FOOD. GREAT SSAM." [level=1]: GOOD FOOD.GREAT SSAM.
+        - generic:
+          - paragraph: Hot grills. Full plates. Your favourite people.Pull up a chair. We’ll bring the good stuff.
+          - generic:
+            - link "Bring your crew" [ref=e21] [cursor=pointer]:
+              - /url: "#reservation"
+              - text: Bring your crew
+              - generic [aria-hidden] [ref=e22]: ↗
+            - link "See what’s cooking" [ref=e23] [cursor=pointer]:
+              - /url: "#menu"
+              - text: See what’s cooking
+              - generic [aria-hidden] [ref=e24]: ↓
+      - link "UNLIMITED FROM ₱499 PER GUEST ↗" [ref=e25] [cursor=pointer]:
+        - /url: "#promos"
+        - generic [ref=e26]: UNLIMITED FROM
+        - strong [ref=e27]: ₱499
+        - generic [ref=e28]: PER GUEST ↗
+      - generic [ref=e29]:
+        - paragraph [ref=e30]: Daily, 11 AM–10 PM
+        - link "A little heat. A lot to love." [ref=e32] [cursor=pointer]:
+          - /url: "#menu"
+          - text: A little heat. A lot to love.
+          - generic [aria-hidden] [ref=e33]: ↓
+      - status
+    - generic "Build your ssam" [ref=e34]:
+      - region "THAT’S A WRAP." [ref=e35]:
+        - generic [ref=e36]:
+          - generic [ref=e37]:
+            - img "Fresh lettuce, garlic, and ssamjang for wrapping" [ref=e38]
+            - generic [aria-hidden] [ref=e39]: THE PERFECT BITEIS YOURS TO MAKE.
+          - generic [ref=e41]:
+            - paragraph [ref=e42]: 03 / A little bit of everything
+            - heading "THAT’S A WRAP." [level=2] [ref=e43]: THAT’SA WRAP.
+            - paragraph [ref=e44]: Lettuce. Your favourite cut. A little heat.Choose your ingredients and watch your ssam take shape.
+            - group "Choose ingredients for your ssam" [ref=e45]:
+              - button "Kimchi" [ref=e46] [cursor=pointer]:
+                - text: Kimchi
+                - generic [aria-hidden] [ref=e48]: +
+              - button "Garlic" [ref=e49] [cursor=pointer]:
+                - text: Garlic
+                - generic [aria-hidden] [ref=e51]: +
+              - button "Ssamjang" [ref=e52] [cursor=pointer]:
+                - text: Ssamjang
+                - generic [aria-hidden] [ref=e54]: +
+              - button "Green onion salad" [ref=e55] [cursor=pointer]:
+                - text: Green onion salad
+                - generic [aria-hidden] [ref=e57]: +
+              - button "Pickled radish" [ref=e58] [cursor=pointer]:
+                - text: Pickled radish
+                - generic [aria-hidden] [ref=e60]: +
+            - generic [ref=e61]:
+              - paragraph [ref=e62]:
+                - strong [ref=e63]: Your bite /
+                - text: Pick a few favourites above.
+              - button "Reset ↺" [disabled] [ref=e64]
+            - button "Wrap my ssam" [disabled] [ref=e65]:
+              - text: Wrap my ssam
+              - generic [aria-hidden] [ref=e66]: ↗
+    - generic "Menu & sets" [ref=e67]:
+      - region "COME HUNGRY." [ref=e68]:
+        - generic [aria-hidden] [ref=e69]:
+          - generic [ref=e70]: GRILL IT.
+          - generic [ref=e71]: ✳WRAP IT.
+          - generic [ref=e72]: ✳LOVE IT.
+          - generic [ref=e73]: ✳맛있게 드세요
+        - generic [ref=e74]:
+          - generic [ref=e75]:
+            - generic [ref=e76]:
+              - paragraph [ref=e77]: 01 / Straight to the good stuff
+              - heading "COME HUNGRY." [level=2] [ref=e78]
+            - paragraph [ref=e79]: Take a closer look. Pick your favourites.Build a table worth gathering around.
+          - generic [ref=e80]:
+            - paragraph [ref=e81]: Tap a dish. Find your favourite.
+            - group "Menu categories" [ref=e82]:
+              - button "All" [pressed] [ref=e83] [cursor=pointer]:
+                - text: All
+                - generic [aria-hidden] [ref=e84]: "04"
+              - button "Grill" [ref=e85] [cursor=pointer]:
+                - text: Grill
+                - generic [aria-hidden] [ref=e86]: "02"
+              - button "Sides" [ref=e87] [cursor=pointer]:
+                - text: Sides
+                - generic [aria-hidden] [ref=e88]: "02"
+          - generic [ref=e89]:
+            - article [ref=e90]:
+              - button "Explore Samgyeopsal" [ref=e91] [cursor=pointer]:
+                - generic [aria-hidden] [ref=e92]: "01"
+                - generic [ref=e93]:
+                  - text: Take a closer look
+                  - generic [aria-hidden] [ref=e94]: ↗
+              - generic [ref=e95]:
+                - heading "Samgyeopsal" [level=3] [ref=e96]
+                - button "Add Samgyeopsal to table" [ref=e97] [cursor=pointer]: +
+              - paragraph [ref=e98]: Thick-cut pork belly for the tabletop grill.
+            - article [ref=e99]:
+              - button "Explore Bulgogi" [ref=e100] [cursor=pointer]:
+                - generic [aria-hidden] [ref=e101]: "02"
+                - generic [ref=e102]:
+                  - text: Take a closer look
+                  - generic [aria-hidden] [ref=e103]: ↗
+              - generic [ref=e104]:
+                - heading "Bulgogi" [level=3] [ref=e105]
+                - button "Add Bulgogi to table" [ref=e106] [cursor=pointer]: +
+              - paragraph [ref=e107]: Thinly sliced beef in a sweet soy marinade.
+            - article [ref=e108]:
+              - button "Explore Kimchi" [ref=e109] [cursor=pointer]:
+                - generic [aria-hidden] [ref=e110]: "03"
+                - generic [ref=e111]:
+                  - text: Take a closer look
+                  - generic [aria-hidden] [ref=e112]: ↗
+              - generic [ref=e113]:
+                - heading "Kimchi" [level=3] [ref=e114]
+                - button "Add Kimchi to table" [ref=e115] [cursor=pointer]: +
+              - paragraph [ref=e116]: Fermented Napa cabbage with Korean chili.
+            - article [ref=e117]:
+              - button "Explore Ssam Set" [ref=e118] [cursor=pointer]:
+                - generic [aria-hidden] [ref=e119]: "04"
+                - generic [ref=e120]:
+                  - text: Take a closer look
+                  - generic [aria-hidden] [ref=e121]: ↗
+              - generic [ref=e122]:
+                - heading "Ssam Set" [level=3] [ref=e123]
+                - button "Add Ssam Set to table" [ref=e124] [cursor=pointer]: +
+              - paragraph [ref=e125]: Lettuce, garlic, and savory ssamjang for wrapping.
+          - generic [ref=e126]:
+            - generic [ref=e127]: Good food is better shared.
+            - link "Find your grill set" [ref=e128] [cursor=pointer]:
+              - /url: "#promos"
+              - text: Find your grill set
+              - generic [aria-hidden] [ref=e129]: ↗
+      - region "ALL IN. ALL YOURS." [ref=e130]:
+        - generic [ref=e131]:
+          - generic [ref=e132]:
+            - paragraph [ref=e133]: 02 / More of what you love
+            - heading "ALL IN. ALL YOURS." [level=2] [ref=e134]: ALL IN.ALL YOURS.
+            - paragraph [ref=e135]: Pick your grill set. Keep the banchan coming. There’s always room for one more round.
+            - generic [aria-hidden] [ref=e136]: 무한리필
+          - generic [ref=e137]:
+            - generic [ref=e138]:
+              - generic [ref=e139]: THE UNLIMITED LINEUP
+              - generic [ref=e140]: PER GUEST
+            - article [ref=e141]:
+              - generic [aria-hidden] [ref=e142]: "01"
+              - generic [ref=e143]:
+                - heading "Pork Unlimited" [level=3] [ref=e144]
+                - paragraph [ref=e145]: Pork belly, rice, and refillable banchan.
+              - strong [ref=e146]: ₱499
+              - button "Choose Pork Unlimited" [ref=e147] [cursor=pointer]: +
+            - article [ref=e148]:
+              - generic [aria-hidden] [ref=e149]: "02"
+              - generic [ref=e150]:
+                - heading "Pork & Beef Unlimited" [level=3] [ref=e151]
+                - paragraph [ref=e152]: Everything in Pork Unlimited, plus sliced beef.
+              - strong [ref=e153]: ₱699
+              - button "Choose Pork & Beef Unlimited" [ref=e154] [cursor=pointer]: +
+            - article [ref=e155]:
+              - generic [aria-hidden] [ref=e156]: "03"
+              - generic [ref=e157]:
+                - heading "Premium Unlimited" [level=3] [ref=e158]
+                - paragraph [ref=e159]: Pork, beef, and a rotating selection of premium cuts.
+              - strong [ref=e160]: ₱899
+              - button "Choose Premium Unlimited" [ref=e161] [cursor=pointer]: +
+            - generic [ref=e162]:
+              - generic [ref=e163]: Rice + refillable banchan included
+              - link "Let’s eat" [ref=e164] [cursor=pointer]:
+                - /url: "#reservation"
+                - text: Let’s eat
+                - generic [aria-hidden] [ref=e165]: ↗
+    - generic "Branches" [ref=e166]:
+      - region "YOUR LOCAL GOOD TIME." [ref=e167]:
+        - generic [ref=e168]:
+          - generic [ref=e169]:
+            - generic [ref=e170]:
+              - paragraph [ref=e171]: 04 / Meet you at the grill
+              - heading "YOUR LOCAL GOOD TIME." [level=2] [ref=e172]: YOUR LOCALGOOD TIME.
+            - paragraph [ref=e173]: Different neighbourhoods. Same full table.Find a spot for your next gathering.
+          - generic [ref=e174]:
+            - article [ref=e175]:
+              - generic [ref=e176]: "01"
+              - heading "Quezon City" [level=3] [ref=e177]
+              - paragraph [ref=e178]: 42 Ember Lane, Quezon City
+              - link "Plan a visit to Quezon City" [ref=e179] [cursor=pointer]:
+                - /url: "#reservation"
+                - text: Plan a visit
+                - generic [aria-hidden] [ref=e180]: ↗
+            - article [ref=e181]:
+              - generic [ref=e182]: "02"
+              - heading "Makati" [level=3] [ref=e183]
+              - paragraph [ref=e184]: 18 Grill Street, Makati
+              - link "Plan a visit to Makati" [ref=e185] [cursor=pointer]:
+                - /url: "#reservation"
+                - text: Plan a visit
+                - generic [aria-hidden] [ref=e186]: ↗
+            - article [ref=e187]:
+              - generic [ref=e188]: "03"
+              - heading "Pasig" [level=3] [ref=e189]
+              - paragraph [ref=e190]: 76 Ssam Avenue, Pasig
+              - link "Plan a visit to Pasig" [ref=e191] [cursor=pointer]:
+                - /url: "#reservation"
+                - text: Plan a visit
+                - generic [aria-hidden] [ref=e192]: ↗
+          - paragraph [ref=e193]: Concept locations shown for illustration.
+    - generic "Book a table" [ref=e194]:
+      - region "YOUR PEOPLE. OUR TABLE." [ref=e195]:
+        - generic [ref=e196]:
+          - generic [ref=e197]:
+            - paragraph [ref=e198]: 05 / Make it a plan
+            - heading "YOUR PEOPLE. OUR TABLE." [level=2] [ref=e199]: YOUR PEOPLE.OUR TABLE.
+            - paragraph [ref=e200]: Birthday? Catch-up? Just really hungry?There’s a seat for you here.
+            - generic [ref=e201]: Daily, 11 AM–10 PM
+          - generic [ref=e203]:
+            - generic [ref=e204]:
+              - heading "Plan your next gathering" [level=3] [ref=e205]
+              - generic [aria-hidden] [ref=e206]: ↗
+            - generic [ref=e207]:
+              - text: Your name
+              - textbox "Your name" [ref=e208]:
+                - /placeholder: What should we call you?
+            - generic [ref=e209]:
+              - text: Your neighbourhood
+              - combobox "Your neighbourhood" [ref=e210]:
+                - option "Choose a branch" [disabled] [selected]
+                - option "Quezon City"
+                - option "Makati"
+                - option "Pasig"
+            - generic [ref=e211]:
+              - text: Date
+              - textbox "Date" [ref=e212]
+            - generic [ref=e213]:
+              - text: Time
+              - textbox "Time" [ref=e214]
+            - generic [ref=e215]:
+              - text: How many at the table?
+              - spinbutton "How many at the table?" [ref=e216]: "2"
+            - button "Check my table details" [ref=e217] [cursor=pointer]:
+              - text: Check my table details
+              - generic [aria-hidden] [ref=e218]: ↗
+            - paragraph [ref=e219]: "A little heads-up: this is a restaurant concept. This form checks your details but doesn’t send a booking."
+      - generic [ref=e221]:
+        - generic [ref=e222]:
+          - link "Back to the good stuff" [ref=e223] [cursor=pointer]:
+            - /url: "#top"
+            - text: Back to the good stuff
+            - generic [aria-hidden] [ref=e224]: ↑
+          - navigation "Footer navigation" [ref=e225]:
+            - link "Menu" [ref=e226] [cursor=pointer]:
+              - /url: "#menu"
+            - link "Find us" [ref=e227] [cursor=pointer]:
+              - /url: "#branches"
+            - link "Get a table ↗" [ref=e228] [cursor=pointer]:
+              - /url: "#reservation"
+        - generic "Ssamjang" [ref=e229]:
+          - text: SSAMJANG
+          - generic [aria-hidden] [ref=e230]: 쌈
+        - generic [ref=e231]:
+          - paragraph [ref=e232]: Korean BBQ. Made for sharing.
+          - paragraph [ref=e233]: Restaurant concept. Imagery, prices & locations are illustrative.
+          - generic [aria-hidden] [ref=e234]: 잘 먹겠습니다

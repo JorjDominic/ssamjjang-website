@@ -1,0 +1,95 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - link "Skip to content" [ref=e4] [cursor=pointer]:
+      - /url: "#main-content"
+    - navigation "Main navigation" [ref=e5]:
+      - link "SSAMJANG EXPRESS home" [ref=e6] [cursor=pointer]:
+        - /url: "#top"
+        - img "SSAMJANG EXPRESS" [ref=e7]
+        - generic [ref=e8]:
+          - text: SSAMJANG
+          - generic [ref=e9]: EXPRESS
+      - generic [ref=e10]:
+        - link "Build your ssam" [ref=e11] [cursor=pointer]:
+          - /url: "#ssam-builder"
+        - link "The menu" [ref=e12] [cursor=pointer]:
+          - /url: "#menu"
+        - link "Grill sets" [ref=e13] [cursor=pointer]:
+          - /url: "#promos"
+        - link "Find us" [ref=e14] [cursor=pointer]:
+          - /url: "#branches"
+        - link "Get a table" [ref=e15] [cursor=pointer]:
+          - /url: "#reservation"
+          - text: Get a table
+          - generic [aria-hidden] [ref=e16]: ↗
+  - generic [ref=e17]:
+    - main:
+      - region "GOOD FOOD. GREAT SSAM.":
+        - group "Grill controls" [ref=e256]:
+          - button "Pause motion" [ref=e257] [cursor=pointer]
+          - button "Sound off" [ref=e258] [cursor=pointer]
+        - status
+      - generic "Branches" [ref=e175]:
+        - region "YOUR LOCAL GOOD TIME." [ref=e176]:
+          - generic [ref=e177]:
+            - generic [ref=e178]:
+              - generic [ref=e179]:
+                - paragraph [ref=e180]: 04 / Meet you at the grill
+                - heading "YOUR LOCAL GOOD TIME." [level=2] [ref=e181]: YOUR LOCALGOOD TIME.
+              - paragraph [ref=e182]: Different neighbourhoods. Same full table.Find a spot for your next gathering.
+            - generic [ref=e183]:
+              - article [ref=e184]:
+                - generic [ref=e185]: "01"
+                - heading "Quezon City" [level=3] [ref=e186]
+                - paragraph [ref=e187]: 42 Ember Lane, Quezon City
+                - generic [ref=e188]:
+                  - button "Select Quezon City" [ref=e189] [cursor=pointer]: Choose this branch
+                  - link "Plan a visit to Quezon City" [ref=e190] [cursor=pointer]:
+                    - /url: "#reservation"
+                    - text: Plan a visit
+                    - generic [aria-hidden] [ref=e191]: ↗
+              - article [ref=e192]:
+                - generic [ref=e193]: "02"
+                - heading "Makati" [level=3] [ref=e194]
+                - paragraph [ref=e195]: 18 Grill Street, Makati
+                - generic [ref=e196]:
+                  - button "Select Makati" [active] [pressed] [ref=e197] [cursor=pointer]: Selected
+                  - link "Plan a visit to Makati" [ref=e198] [cursor=pointer]:
+                    - /url: "#reservation"
+                    - text: Plan a visit
+                    - generic [aria-hidden] [ref=e199]: ↗
+              - article [ref=e200]:
+                - generic [ref=e201]: "03"
+                - heading "Pasig" [level=3] [ref=e202]
+                - paragraph [ref=e203]: 76 Ssam Avenue, Pasig
+                - generic [ref=e204]:
+                  - button "Select Pasig" [ref=e205] [cursor=pointer]: Choose this branch
+                  - link "Plan a visit to Pasig" [ref=e206] [cursor=pointer]:
+                    - /url: "#reservation"
+                    - text: Plan a visit
+                    - generic [aria-hidden] [ref=e207]: ↗
+            - paragraph [ref=e208]: Concept locations shown for illustration.
+      - option "Choose a branch" [disabled]
+      - option "Quezon City"
+      - option "Makati" [selected]
+      - option "Pasig"
+    - navigation "Table stations" [ref=e259]:
+      - link "01 / Grill" [ref=e260] [cursor=pointer]:
+        - /url: "#top"
+      - link "02 / Build your ssam" [ref=e261] [cursor=pointer]:
+        - /url: "#ssam-builder"
+      - link "03 / Menu & sets" [ref=e262] [cursor=pointer]:
+        - /url: "#menu"
+      - link "04 / Branches" [ref=e263] [cursor=pointer]:
+        - /url: "#branches"
+      - link "05 / Book a table" [ref=e264] [cursor=pointer]:
+        - /url: "#reservation"
+  - complementary "Your table plan" [ref=e265]:
+    - generic [ref=e266]:
+      - text: YOUR TABLE PLAN
+      - status [ref=e267]: Makati
+    - link "Plan my visit" [ref=e268] [cursor=pointer]:
+      - /url: "#reservation"
+      - text: Plan my visit
+      - generic [aria-hidden] [ref=e269]: ↗
+    - button "Clear table plan" [ref=e270] [cursor=pointer]: ×
