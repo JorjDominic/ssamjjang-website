@@ -2,6 +2,12 @@ export function canLoadScene() {
   return !navigator.connection?.saveData;
 }
 
+export function isLowEndDevice() {
+  return Boolean(navigator.connection?.saveData ||
+    (navigator.hardwareConcurrency ?? 8) <= 4 ||
+    (navigator.deviceMemory ?? 8) <= 4);
+}
+
 export function supportsWebGL() {
   try {
     const context = document.createElement('canvas').getContext('webgl2', {

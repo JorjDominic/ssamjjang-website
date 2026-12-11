@@ -1,6 +1,7 @@
 attribute float aSeed;
 uniform float uTime;
 uniform float uCook;
+uniform float uSize;
 varying float vOpacity;
 
 void main() {
@@ -12,6 +13,6 @@ void main() {
   p.y = 0.16 + life * 2.65;
   vec4 view = modelViewMatrix * vec4(p, 1.0);
   vOpacity = sin(life * 3.14159) * uCook * 0.075;
-  gl_PointSize = (190.0 + life * 290.0) / max(1.0, -view.z);
+  gl_PointSize = uSize * (190.0 + life * 290.0) / max(1.0, -view.z);
   gl_Position = projectionMatrix * view;
 }

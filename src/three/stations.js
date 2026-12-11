@@ -1,9 +1,28 @@
-// World coordinates remain independent of HTML panel layout.
-export const stations = [
-  { id: 'top', label: 'Grill', camPos: [-0.6, 2.7, 4.4], camTarget: [-1.1, 0, 0], fov: 52, lightColor: '#ffbb82', panelId: 'top' },
-  { id: 'ssam-builder', label: 'Build your ssam', camPos: [6, 2.8, 4.5], camTarget: [4.9, 0, 0], fov: 52, lightColor: '#c7d59a', panelId: 'ssam-builder' },
-  { id: 'menu', label: 'Menu & sets', camPos: [12.5, 4.8, 6.1], camTarget: [10.8, 0, 0], fov: 52, lightColor: '#ffd1a1', panelId: 'menu' },
-  { id: 'branches', label: 'Branches', camPos: [11, 9, 12], camTarget: [9, .5, 0], fov: 58, lightColor: '#ed9b83', panelId: 'branches' },
-  { id: 'reservation', label: 'Book a table', camPos: [13, 10, 19], camTarget: [9, .7, 0], fov: 58, lightColor: '#ffcc8b', panelId: 'reservation' },
+import { businesses } from '../data/site.js';
+
+const looks = [
+  { lightColor: '#ffb089', darkFog: '#211613', lightFog: '#f5e5d8' },
+  { lightColor: '#ffe0a0', darkFog: '#332a1c', lightFog: '#fff1cf' },
+  { lightColor: '#fff4da', darkFog: '#29251d', lightFog: '#f0eadf' },
 ];
-export const stationIndex = (id) => id === 'promos' ? 2 : stations.findIndex(station => station.id === id);
+
+export const galleryStation = {
+  id: 'top', label: 'Home', x: 32,
+  camPos: [32, 0, 10.8], camTarget: [32, 0, 0], fov: 45,
+  lightColor: '#ffbd76', darkFog: '#151512', lightFog: '#faf4e9', fogRange: [12.5, 26],
+};
+
+function stop(id, label, x, look) {
+  return { id, label, camPos: [x + .7, 2.3, 5], camTarget: [x + .85, .15, 0], fov: 49, ...look };
+}
+
+export const stations = [
+  galleryStation,
+  ...businesses.map(({ id, label, accent }, index) => ({
+    ...stop(id, label, (index + 1) * 8, looks[index]),
+    accent,
+    x: (index + 1) * 8,
+  })),
+];
+
+export const stationIndex = (id) => stations.findIndex(station => station.id === id);

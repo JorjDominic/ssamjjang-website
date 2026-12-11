@@ -9,9 +9,11 @@ const positions = [
   [-0.87, -0.57], [-0.44, -0.57], [0, -0.57], [0.44, -0.57], [0.87, -0.57],
   [-0.48, 0.54], [0, 0.54], [0.48, 0.54],
 ];
+const overviewPositions = [[-.52, 0], [0, .14], [.52, -.13]];
 const stagger = new Float32Array(positions.map((_, index) => index / (positions.length - 1)));
 
-export default function MeatStrips({ controls, reduced, interaction, onFlip, pointer, progress }) {
+export default function MeatStrips({ controls, reduced, interaction, onFlip, pointer, active, overview = false }) {
+  const slices = overview ? overviewPositions : positions;
   const { gl, camera } = useThree();
   const picking = useMemo(() => ({ ray: new Raycaster(), point: new Vector2() }), []);
   const hoverTime = useRef(0);
@@ -30,7 +32,7 @@ export default function MeatStrips({ controls, reduced, interaction, onFlip, poi
   const uniforms = useMemo(() => ({ uStory: { value: 1 }, uCook: { value: 0.75 }, uHover: { value: -1 } }), []);
 
   function updateSlice(index, angle = 0, lift = 0) {
-    const [x, z] = positions[index];
+    const [x, z] = slices[index];
     transform.position.set(x, 0.005 + lift, z);
     transform.rotation.set(0, 0.11 * (index % 3 - 1), angle);
     transform.updateMatrix();
@@ -45,18 +47,18 @@ export default function MeatStrips({ controls, reduced, interaction, onFlip, poi
       updateSlice(index, state.turns * Math.PI);
       mesh.current.instanceMatrix.needsUpdate = true;
     } else state.started = performance.now();
-    onFlip(index);
+    onFlip?.(index);
     interaction.current.invalidate?.();
   }
 
   useLayoutEffect(() => {
-    positions.forEach((_, index) => updateSlice(index));
+    slices.forEach((_, index) => updateSlice(index));
     mesh.current.instanceMatrix.needsUpdate = true;
   }, []);
 
   useEffect(() => {
     const click = event => {
-      if (Math.round(progress.current * 4) !== 0 || interaction.current.dragged) return;
+      if (!active || interaction.current.dragged) return;
       const rect = gl.domElement.getBoundingClientRect();
       picking.point.set((event.clientX-rect.left)/rect.width*2-1,-(event.clientY-rect.top)/rect.height*2+1);
       picking.ray.setFromCamera(picking.point,camera);
@@ -64,22 +66,22 @@ export default function MeatStrips({ controls, reduced, interaction, onFlip, poi
       if (hit) flip(hit.instanceId);
     };
     gl.domElement.addEventListener('click',click);
-    return () => gl.domElement.removeEventListener('click',click);
-  }, [gl,camera,picking,progress,interaction,reduced,onFlip]);
+    return () => { gl.domElement.removeEventListener('click', click); if (active) gl.domElement.style.cursor = ''; };
+  }, [gl,camera,picking,active,interaction,reduced,onFlip]);
 
   useFrame((_, delta) => {
     hoverTime.current += Math.min(delta,.1);
     if (hoverTime.current >= .05) {
       hoverTime.current = 0;
-      const active = Math.round(progress.current*4) === 0;
       picking.point.set(pointer.current.x,-pointer.current.y);
       picking.ray.setFromCamera(picking.point,camera);
-      hovered.current = active ? picking.ray.intersectObject(mesh.current,false)[0]?.instanceId ?? -1 : -1;
+      hovered.current = active && pointer.current.inside ? picking.ray.intersectObject(mesh.current,false)[0]?.instanceId ?? -1 : -1;
       if (active) gl.domElement.style.cursor = hovered.current >= 0 ? 'pointer' : '';
     }
     material.current.uniforms.uStory.value = controls.story.value;
     material.current.uniforms.uCook.value = controls.cook.value;
     material.current.uniforms.uHover.value = hovered.current < 0 ? -1 : stagger[hovered.current];
+    if (overview) return;
     if (request.current !== interaction.current.request) {
       request.current = interaction.current.request;
       flip((request.current - 1) % positions.length);
@@ -96,7 +98,7 @@ export default function MeatStrips({ controls, reduced, interaction, onFlip, poi
     if (changed) mesh.current.instanceMatrix.needsUpdate = true;
   });
 
-  return <instancedMesh ref={mesh} args={[geometry, undefined, positions.length]} frustumCulled={false}>
+  return <instancedMesh ref={mesh} args={[geometry, undefined, slices.length]} frustumCulled={false}>
     <shaderMaterial ref={material} vertexShader={vertexShader} fragmentShader={fragmentShader} uniforms={uniforms} />
   </instancedMesh>;
 }

@@ -1,13 +1,70 @@
+export const businesses = [
+  {
+    id: 'restaurant',
+    label: 'Restaurant',
+    name: 'SSAMJANG Korean Restaurant',
+    established: 'March 2020',
+    blurb: 'SSAMJANG Korean Restaurant specializes in both authentic, individually ordered Korean dishes and an all-you-can-eat samgyupsal experience.',
+    accent: '#ff8c72',
+    hours: 'TODO',
+    address: 'TODO',
+    contact: 'TODO',
+    priceNote: 'TODO',
+    mapLink: 'TODO',
+    highlights: ['TODO'],
+    photos: ['/photos/cover-restaurant.webp'],
+  },
+  {
+    id: 'express',
+    label: 'Express',
+    name: 'SSAMJANG Express',
+    established: 'March 2022',
+    blurb: 'SSAMJANG Express offers fast-service, authentic Korean meals and snacks that are freshly prepared and affordable.',
+    accent: '#f1ce72',
+    hours: 'TODO',
+    address: 'TODO',
+    contact: 'TODO',
+    priceNote: 'TODO',
+    mapLink: 'TODO',
+    highlights: ['TODO'],
+    photos: ['/photos/cover-express.webp'],
+  },
+  {
+    id: 'mart',
+    label: 'Mart',
+    name: 'SSAMJANG Express Mart',
+    established: 'December 2023',
+    blurb: 'SSAMJANG Express Mart is a unique Korean snack bar and grocery store that offers prepared meals, snacks, and essentials within an authentic Hanok-style setting. (Hanok is the traditional Korean house.)',
+    accent: '#e3bb8c',
+    hours: 'TODO',
+    address: 'TODO',
+    contact: 'TODO',
+    priceNote: 'TODO',
+    mapLink: 'TODO',
+    highlights: [],
+    photos: ['/photos/cover-mart.webp'],
+  },
+];
+
+const galleryMix = ['restaurant', 'restaurant', 'express', 'express', 'mart'];
+const galleryFiles = typeof __BUSINESS_GALLERY_PHOTOS__ === 'undefined' ? [] : __BUSINESS_GALLERY_PHOTOS__;
+
+export const galleryPhotos = galleryMix.map((business, index) => {
+  const slot = galleryMix.slice(0, index).filter(id => id === business).length;
+  const filename = galleryFiles.filter(file => file.toLowerCase().startsWith(business + '-'))[slot];
+  return {
+    id: `${business}-${slot + 1}`,
+    business,
+    src: filename ? `/photos/${encodeURIComponent(filename)}` : null,
+    caption: businesses.find(item => item.id === business).name,
+  };
+});
+
 export const site = {
-  brand: 'SSAMJANG EXPRESS',
-  tagline: 'Korean BBQ, hot off the grill.',
-  description: 'Gather around the grill and build your perfect bite.',
-  hours: 'Daily, 11 AM–10 PM',
-  tiers: [
-    { name: 'Pork Unlimited', price: 499, detail: 'Pork belly, rice, and refillable banchan.' },
-    { name: 'Pork & Beef Unlimited', price: 699, detail: 'Everything in Pork Unlimited, plus sliced beef.' },
-    { name: 'Premium Unlimited', price: 899, detail: 'Pork, beef, and a rotating selection of premium cuts.' },
-  ],
+  brand: 'SSAMJANG',
+  businesses,
+  hours: '',
+  tiers: [],
   banchan: [
     { id: 'kimchi', name: 'Kimchi' },
     { id: 'garlic', name: 'Garlic' },
@@ -15,17 +72,8 @@ export const site = {
     { id: 'green-onion', name: 'Green onion salad' },
     { id: 'radish', name: 'Pickled radish' },
   ],
-  menu: [
-    { name: 'Samgyeopsal', image: '/food/samgyeopsal.webp', category: 'Grill', detail: 'Thick-cut pork belly for the tabletop grill.' },
-    { name: 'Bulgogi', image: '/food/bulgogi.webp', category: 'Grill', detail: 'Thinly sliced beef in a sweet soy marinade.' },
-    { name: 'Kimchi', image: '/food/kimchi.webp', category: 'Sides', detail: 'Fermented Napa cabbage with Korean chili.' },
-    { name: 'Ssam Set', image: '/food/ssam-set.webp', category: 'Sides', detail: 'Lettuce, garlic, and savory ssamjang for wrapping.' },
-  ],
-  branches: [
-    { name: 'Quezon City', detail: '42 Ember Lane, Quezon City' },
-    { name: 'Makati', detail: '18 Grill Street, Makati' },
-    { name: 'Pasig', detail: '76 Ssam Avenue, Pasig' },
-  ],
+  menu: [],
+  branches: [],
 };
 
 export const formatPrice = new Intl.NumberFormat('en-PH', {

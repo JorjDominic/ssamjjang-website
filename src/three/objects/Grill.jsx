@@ -10,7 +10,6 @@ void main() {
   gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
 }
 `;
-const coalsUniforms = { uTime: { value: 0 }, uIgnition: { value: 0 } };
 
 // Cross-section of the spun metal dish, from its outer wall up and over the lip.
 const profile = [
@@ -27,6 +26,7 @@ const bars = Array.from({ length: 17 }, (_, i) => {
 export default function Grill({ time, reduced }) {
   const grate = useRef(), charcoal = useRef();
   const dummy = useMemo(() => new Object3D(), []);
+  const coalsUniforms = useMemo(() => ({ uTime: { value: 0 }, uIgnition: { value: 0 } }), []);
   useLayoutEffect(() => {
     bars.forEach(({x,length},i) => {
       dummy.position.set(x,-.056,0);dummy.rotation.set(Math.PI/2,0,0);dummy.scale.set(.026,length,.026);dummy.updateMatrix();grate.current.setMatrixAt(i,dummy.matrix);

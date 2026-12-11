@@ -10,7 +10,7 @@ const bowls = site.banchan.map((_, i) => [4.3 + i * .76, -.48, -.85]);
 const pieces = 12;
 const leafCenter = [6, -.38, .95];
 
-export default function Banchan({ ssam, onIngredient, progress, pointer, reduced }) {
+export default function Banchan({ ssam, onIngredient, active, pointer, reduced }) {
   const { gl, camera, invalidate } = useThree();
   const bowlMesh = useRef();
   const foodMeshes = useRef([]);
@@ -41,7 +41,7 @@ export default function Banchan({ ssam, onIngredient, progress, pointer, reduced
     const pointerDown = event => { down = [event.clientX,event.clientY]; };
     const click = (event) => {
       if (down && Math.hypot(event.clientX-down[0],event.clientY-down[1]) > 8) return;
-      if (Math.round(progress.current * 4) !== 1) return;
+      if (!active) return;
       const rect = gl.domElement.getBoundingClientRect();
       cursor.set((event.clientX-rect.left)/rect.width*2-1, -(event.clientY-rect.top)/rect.height*2+1);
       raycaster.setFromCamera(cursor, camera);
@@ -50,17 +50,16 @@ export default function Banchan({ ssam, onIngredient, progress, pointer, reduced
     };
     gl.domElement.addEventListener('pointerdown', pointerDown);
     gl.domElement.addEventListener('click', click);
-    return () => { gl.domElement.removeEventListener('pointerdown',pointerDown); gl.domElement.removeEventListener('click', click); };
-  }, [gl, camera, cursor, raycaster, onIngredient, progress]);
+    return () => { gl.domElement.removeEventListener('pointerdown',pointerDown); gl.domElement.removeEventListener('click', click); if (active) gl.domElement.style.cursor = ''; };
+  }, [gl, camera, cursor, raycaster, onIngredient, active]);
   useFrame((state, delta) => {
     const dt = Math.min(delta, .05);
-    const active = Math.round(progress.current * 4) === 1;
     pickTime.current += dt;
     if (pickTime.current > .05) {
       pickTime.current = 0;
       cursor.set(pointer.current.x, -pointer.current.y);
       raycaster.setFromCamera(cursor, camera);
-      const hit = active ? raycaster.intersectObject(bowlMesh.current, false)[0] : null;
+      const hit = active && pointer.current.inside ? raycaster.intersectObject(bowlMesh.current, false)[0] : null;
       hovered.current = hit?.instanceId ?? -1;
       if (active) gl.domElement.style.cursor = hovered.current >= 0 ? 'pointer' : '';
     }
@@ -127,7 +126,5 @@ export default function Banchan({ ssam, onIngredient, progress, pointer, reduced
       <meshStandardMaterial color="#303d3e" roughness={.28} metalness={.15} />
     </mesh>
     
-    <pointLight position={[5.5,3,1.6]} color="#ffe0b5" intensity={38} distance={9} decay={2} />
-    <pointLight position={[7,2,-2]} color="#b8d9ea" intensity={20} distance={7} decay={2} />
   </group>;
 }

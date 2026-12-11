@@ -1,32 +1,60 @@
 import { useRef } from 'react';
 import { useFrame } from '@react-three/fiber';
-import { Vector3 } from 'three';
 import { damp } from '../../utils/damp.js';
-import { stations } from '../stations.js';
+import { galleryStation } from '../stations.js';
+import { heroCloseDistance, heroFraming, overviewAngle, overviewFov, sampleHeroStory } from '../heroStory.js';
 
-export default function CameraRig({ pointer, progress, reduced, time }) {
-  const value = useRef(progress.current);
-  const target = useRef(new Vector3());
-  useFrame(({ camera, size, scene, invalidate }, delta) => {
-    const destination = progress.current * (stations.length - 1);
-    value.current = reduced ? Math.round(destination) : damp(value.current, destination, 7, Math.min(delta, 0.1));
-    const i = Math.min(stations.length - 2, Math.floor(value.current));
-    const a = stations[i], b = stations[i + 1];
-    const t = value.current - i, ease = t * t * (3 - 2 * t);
-    const mobile = size.width <= 640;
-    const mobileEnd = Math.max(0, value.current - 2) / 2;
-    const mix = (x, y) => x + (y - x) * ease;
-    const breath = reduced ? 0 : Math.sin(time.value * .4) * .015;
-    camera.position.set(mix(a.camPos[0], b.camPos[0]) + (mobile ? 0 : pointer.current.x * .025), mix(a.camPos[1], b.camPos[1]) + breath + (mobile ? 1.1 + mobileEnd * 3 : 0), mix(a.camPos[2], b.camPos[2]) + (mobile ? 2 + mobileEnd * 14 : 0));
-    target.current.set(mix(a.camTarget[0], b.camTarget[0]) + (mobile ? 1.1 : 0), mix(a.camTarget[1], b.camTarget[1]) + (mobile ? -.35 : 0), mix(a.camTarget[2], b.camTarget[2]));
-    camera.lookAt(target.current);
-    camera.fov = mix(a.fov, b.fov) + (mobile ? 9 + mobileEnd * 8 : 0);
-    const banchanWeight = Math.min(1, Math.max(0, value.current));
-    if (mobile) camera.setViewOffset(size.width, size.height, 0, size.height * .20 * banchanWeight, size.width, size.height);
-    else if (camera.view?.enabled) camera.clearViewOffset();
-    camera.updateProjectionMatrix();
-    if (scene.fog) { const distance = camera.position.distanceTo(target.current); scene.fog.near = Math.max(10, distance - 10); scene.fog.far = distance + 25; }
-    if (!reduced && Math.abs(destination - value.current) > .0001) invalidate();
-  });
+export default function CameraRig({ story, reduced }) {
+  const paint = useRef({ close: -1, side: '', chapterOpacity: [], width: 0, height: 0, fov: 0, offset: 0 });
+  useFrame(({ camera, size, gl }, delta) => {
+    const view = story.current;
+    view.value = reduced ? view.target : damp(view.value, view.target, 10, Math.min(delta, .1));
+    if (Math.abs(view.value - view.target) < .0001) view.value = view.target;
+    sampleHeroStory(view.value, reduced, view.sample);
+    view.publish?.(view.value, view.sample, reduced);
+    const { focus, close, activeFocus, tracking, transition, pitch, orbit, dolly,
+      chapterBlend, chapterFrom, chapterTo } = view.sample;
+    const hero = gl.domElement.closest('.business-hero');
+    for (let index = 0; index < 3; index++) {
+      const opacity = transition * ((index === chapterFrom ? 1 - chapterBlend : 0) + (index === chapterTo ? chapterBlend : 0));
+      if (paint.current.chapterOpacity[index] !== opacity) {
+        hero?.style.setProperty(`--chapter-${index}`, opacity);
+        paint.current.chapterOpacity[index] = opacity;
+      }
+    }
+    const mediaSide = activeFocus === 0 ? 'right' : 'left';
+    const maskFrame = close * Math.max(0, 1 - tracking * 1.6);
+    if (paint.current.close !== maskFrame || paint.current.side !== mediaSide) {
+      const layer = gl.domElement.closest('.section-canvas');
+      layer?.style.setProperty('--story-frame', maskFrame);
+      if (layer) layer.dataset.mediaSide = mediaSide;
+      paint.current.close = maskFrame;
+      paint.current.side = mediaSide;
+    }
+    const framing = heroFraming(size, view.overviewRatio);
+    const { stacked } = view;
+    const focusX = galleryStation.x + (reduced ? 0 : focus * framing.spacing);
+    const distance = galleryStation.camPos[2]
+      + (reduced ? 0 : (heroCloseDistance(framing, stacked) - galleryStation.camPos[2]) * close);
+    const angle = (1 - close) * overviewAngle + (reduced ? 0 : close * .44 + pitch);
+    const fov = overviewFov + (galleryStation.fov - overviewFov) * close;
+    const shotDistance = distance * (1 + dolly)
+      * Math.tan(galleryStation.fov * Math.PI / 360) / Math.tan(fov * Math.PI / 360);
+    camera.position.set(focusX + orbit * shotDistance, Math.sin(angle) * shotDistance, Math.cos(angle) * shotDistance);
+    camera.lookAt(focusX, 0, 0);
+    camera.updateMatrixWorld();
+
+    if (!size.width || !size.height) return;
+    const offset = stacked ? size.height * close * .18 : 0;
+    const projection = paint.current;
+    if (projection.width !== size.width || projection.height !== size.height || projection.fov !== fov || projection.offset !== offset) {
+      camera.fov = fov;
+      camera.setViewOffset(size.width, size.height, 0, offset, size.width, size.height);
+      projection.width = size.width;
+      projection.height = size.height;
+      projection.fov = fov;
+      projection.offset = offset;
+    }
+  }, -2);
   return null;
 }

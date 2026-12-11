@@ -16,18 +16,25 @@
   font-display: swap;
 }
 :root {
-  color-scheme: dark;
-  --color-background: #151512;
-  --color-surface: #21211d;
-  --color-panel: #1b1b17;
-  --color-primary: #f0e8d9;
-  --color-accent: #f35b40;
-  --color-text: #f0e8d9;
-  --color-muted: #b9b8ac;
-  --color-border: #4a4a40;
-  --color-paper: #f0e8d9;
+  color-scheme: light;
+  --color-background: #faf4e9;
+  --color-surface: #fffaf2;
+  --color-panel: #fffaf2;
+  --color-primary: #28231d;
+  --color-accent: #a33223;
+  --color-accent-hover: #852719;
+  --color-on-accent: #fffaf2;
+  --color-peach: #f6dfd2;
+  --color-sage: #edf0df;
+  --color-olive: #4b572d;
+  --color-text: #28231d;
+  --color-muted: #62574b;
+  --color-border: #a69887;
+  --color-paper: #fffaf2;
   --color-ink: #20201b;
   --color-red: #b82e1e;
+  --color-hero-glow: #eac2a666;
+  --color-board-shadow: #cd9a86;
   --font-body: Manrope, system-ui, 'Malgun Gothic', sans-serif;
   --font-heading: 'Playfair Display', Georgia, serif;
   --font-promo: Anton, Impact, sans-serif;
@@ -35,6 +42,27 @@
   --section-space: clamp(2.5rem, 5vw, 5rem);
   --gap: clamp(1rem, 2vw, 2rem);
   --radius: 3px;
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --color-background: #151512;
+  --color-surface: #21211d;
+  --color-panel: #21211d;
+  --color-primary: #f0e8d9;
+  --color-accent: #ff8c72;
+  --color-accent-hover: #ffa48e;
+  --color-on-accent: #251813;
+  --color-peach: #38241f;
+  --color-sage: #282d21;
+  --color-olive: #c5cd91;
+  --color-text: #f0e8d9;
+  --color-muted: #c3b9a9;
+  --color-border: #807463;
+  --color-paper: #26231e;
+  --color-ink: #f0e8d9;
+  --color-red: #ff8c72;
+  --color-hero-glow: #55311c66;
+  --color-board-shadow: #60372c;
 }
 *, *::before, *::after { box-sizing: border-box; }
 body { margin: 0; background: var(--color-background); color: var(--color-text); font: 400 1rem/1.6 var(--font-body); }
@@ -45,5 +73,5 @@ button, input, select { font: inherit; }
 img { display: block; max-width: 100%; }
 
 #root { isolation: isolate; }
-::selection { background: var(--color-accent); color: var(--color-background); }
+::selection { background: var(--color-accent); color: var(--color-on-accent); }
 html { scroll-padding-top: 1rem; }
